@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZimNova – Offline-Wissensbibliothek mit KI</title>
+    <meta
+      name="description"
+      content="ZimNova ist ein lokaler ZIM-Viewer mit KI: ruhig lesen, blitzschnell durchsuchen und Fragen mit Quellen beantworten – auch ohne Internet. Kostenlos für Windows."
+    />
+    <meta name="theme-color" content="#f3eee3" />
+    <meta property="og:title" content="ZimNova – Wissen, das bleibt." />
+    <meta
+      property="og:description"
+      content="Lokaler ZIM-Viewer mit KI-Assistent. Offline lesen, suchen und fragen – ohne Konto, ohne Telemetrie."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://jackoneill199.github.io/zimnova-app/assets/home.png" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="ZimNova Start">
+          <img class="brand-mark" src="favicon.svg" alt="" width="34" height="34" />
+          <span class="brand-copy">
+            <span class="brand-name">ZimNova</span>
+            <span class="brand-sub">Offline-Wissen</span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a href="#funktionen">Funktionen</a>
+          <a href="#einblicke">Einblicke</a>
+          <a href="#ki">KI</a>
+          <a href="#download">Download</a>
+        </nav>
+        <a
+          class="header-cta"
+          href="https://github.com/JackONeill199/zimnova-app/releases/latest"
+          target="_blank"
+          rel="noopener"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12" />
+            <path d="m7 10 5 5 5-5" />
+            <path d="M5 21h14" />
+          </svg>
+          Herunterladen
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <div class="wrap">
+          <div class="hero-copy">
+            <span class="kicker">Offline-Wissensbibliothek</span>
+            <h1>Wissen, das bleibt.<em>Frag einfach.</em></h1>
+            <p class="hero-lead">
+              ZimNova macht deine ZIM-Dateien zu einer ruhigen, schnellen Bibliothek: lesen wie auf Papier,
+              alles auf einmal durchsuchen und Fragen mit Quellen beantworten – mit lokaler KI oder ganz ohne.
+              Auch dann, wenn das Internet weg ist.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/JackONeill199/zimnova-app/releases/download/v1.0.0/ZimNova-Setup-1.0.0.exe"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12" />
+                  <path d="m7 10 5 5 5-5" />
+                  <path d="M5 21h14" />
+                </svg>
+                Für Windows herunterladen
+              </a>
+              <a class="btn btn-ghost" href="#einblicke">
+                So sieht es aus
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m13 6 6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+            <ul class="hero-meta">
+              <li>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Kostenlos, Version 1.0.0
+              </li>
+              <li>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Kein Konto, keine Telemetrie
+              </li>
+              <li>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Läuft ohne Internet
+              </li>
+            </ul>
+          </div>
+          <figure class="hero-shot">
+            <img
+              src="assets/home.png"
+              width="1440"
+              height="900"
+              alt="ZimNova Startseite mit Suchfeld, Bibliothekskarten für OWASP Top 10 und Ubuntuusers Wiki und der Seitenleiste mit Quellen."
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Facts -->
+      <section class="strip" aria-label="Auf einen Blick">
+        <div class="wrap strip-grid">
+          <div class="strip-item">
+            <strong>0 Bytes</strong>
+            <span>Netz nötig zum Lesen und Suchen</span>
+          </div>
+          <div class="strip-item">
+            <strong>Eine Datei</strong>
+            <span>ZIM = komplette Wissenssammlung</span>
+          </div>
+          <div class="strip-item">
+            <strong>Lokal oder Cloud</strong>
+            <span>KI mit LM Studio, Ollama, llama.cpp, OpenRouter</span>
+          </div>
+          <div class="strip-item">
+            <strong>Deine Daten</strong>
+            <span>Bleiben auf deinem Gerät</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section class="section" id="funktionen">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="kicker">Funktionen</span>
+            <h2>Alles, was du zum Stöbern brauchst.</h2>
+            <p>Ein Ort für deine Bibliothek, deine Suche und deine Fragen – ohne Tab-Chaos und ohne Abo.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" /></svg>
+              </span>
+              <h3>Bibliothek</h3>
+              <p>ZIM-Dateien per Dateiauswahl, Ordner-Scan oder Pfad hinzufügen. Die Dateien bleiben, wo sie sind – nichts wird kopiert.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7" /><path d="m21 21-4.3-4.3" /></svg>
+              </span>
+              <h3>Suche über alles</h3>
+              <p>Volltext über alle Quellen oder nur eine, dazu Titelsuche und Vorschläge beim Tippen. Titel-Treffer stehen vorne, Vorschauen kommen sofort nach.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14" /><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></svg>
+              </span>
+              <h3>Lesen wie auf Papier</h3>
+              <p>Bereinigte Artikel ohne Menüs und Skripte, mit Inhaltsverzeichnis, Lesefortschritt, Lesezeit und internen Links zwischen Artikeln.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" /><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z" /></svg>
+              </span>
+              <h3>KI-Assistent</h3>
+              <p>Durchsucht die passenden Artikel, wählt Textstellen aus und antwortet als Stream mit nummerierten Belegen. Jeder Beleg führt zur Quelle.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><path d="m9 12 2 2 4-4" /></svg>
+              </span>
+              <h3>Offline &amp; privat</h3>
+              <p>Lesen und Suchen brauchen nie Internet. Kein Konto, keine Telemetrie; API-Schlüssel bleiben lokal in deiner Einstellungsdatei.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" /><path d="M12 18h.01" /></svg>
+              </span>
+              <h3>Warmes Design</h3>
+              <p>Helles Papier-Design als Standard, wahlweise dunkel oder wie das System. Die Oberfläche passt sich an schmale Fenster und Tablets an.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screenshot tour -->
+      <section class="section section-alt" id="einblicke">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="kicker">Einblicke</span>
+            <h2>So sieht ZimNova aus.</h2>
+            <p>Ruhige Papieransicht, klare Trefferlisten und ein Assistent, der seine Quellen zeigt.</p>
+          </div>
+          <div class="tour">
+            <div class="tour-row">
+              <figure class="tour-shot">
+                <img
+                  src="assets/search.png"
+                  width="1440"
+                  height="900"
+                  loading="lazy"
+                  alt="Suchergebnisse für injection mit Trefferzahl, Quellenfiltern und hervorgehobenen Vorschau-Ausschnitten."
+                />
+              </figure>
+              <div class="tour-copy">
+                <span class="tour-step">Suche</span>
+                <h3>Ein Suchfeld für deine ganze Bibliothek.</h3>
+                <p>
+                  Tippe einen Begriff ein – die Trefferliste erscheint sofort, während Zählung und Vorschauen im
+                  Hintergrund nachgeladen werden. Auch bei riesigen Wikipedia-Archiven bleibt die Suche bedienbar.
+                </p>
+                <ul>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                    Titel-Treffer zuerst, Kategorien und Vorlagen hinten
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                    Quellen einzeln filtern, nur Titel oder Volltext durchsuchen
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                    Doppelte Titel über mehrere Quellen werden zusammengefasst
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tour-row reverse">
+              <figure class="tour-shot">
+                <img
+                  src="assets/reader.png"
+                  width="1440"
+                  height="900"
+                  loading="lazy"
+                  alt="Artikelansicht des OWASP-Artikels A05:2025 Injection mit Inhaltsverzeichnis, Lesezeit und Papier-Layout."
+                />
+              </figure>
+              <div class="tour-copy">
+                <span class="tour-step">Reader</span>
+                <h3>Lesen ohne Ablenkung.</h3>
+                <p>
+                  Menüs, Skripte und Werbe-Bausteine fliegen raus. Übrig bleibt der Artikel auf warmem Papier – breit
+                  genug für Tabellen und lange Zeilen, mit Inhaltsverzeichnis und Fortschrittsbalken.
+                </p>
+                <ul>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                    Inhaltsverzeichnis aus den Überschriften des Artikels
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                    Interne Links öffnen im Reader, „Zurück“ führt durch deinen Verlauf
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                    Bilder und Medien kommen sicher über die eingebaute Ressourcen-Weiche
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tour-row">
+              <figure class="tour-shot">
+                <img
+                  src="assets/ai.png"
+                  width="1440"
+                  height="900"
+                  loading="lazy"
+                  alt="KI-Panel rechts neben dem Artikel: Modus Quellen, Quellenauswahl und Beispiel-Fragen."
+                />
+              </figure>
+              <div class="tour-copy">
+                <span class="tour-step">KI-Assistent</span>
+                <h3>Antworten mit Belegen, nicht aus dem Bauch.</h3>
+                <p>
+                  Der Assistent sucht die passenden Artikel in deinen Quellen, wählt die besten Textstellen aus und
+                  antwortet daraus. Jede Aussage bekommt eine Nummer, jede Nummer führt zur Quelle und zum Artikel.
+                </p>
+                <ul>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                    Findet die KI nichts, sagt sie das und schlägt Suchbegriffe vor
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                    Geöffneter Artikel wird auf Wunsch als Quelle einbezogen
+                  </li>
+                  <li>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                    Antwort als Stream, jederzeit stoppbar, Verlauf bleibt lokal
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tour-row reverse">
+              <figure class="tour-shot phone">
+                <img
+                  src="assets/home-mobile.png"
+                  width="780"
+                  height="1688"
+                  loading="lazy"
+                  alt="ZimNova auf einem schmalen Bildschirm mit eingeklappter Seitenleiste, Suchfeld und Bibliothekskarte."
+                />
+              </figure>
+              <div class="tour-copy">
+                <span class="tour-step">Unterwegs</span>
+                <h3>Auch auf kleinen Bildschirmen.</h3>
+                <p>
+                  Die Seitenleiste klappt ein, Karten stapeln sich sauber und das Suchfeld bleibt erreichbar. So
+                  liest und suchst du auch im schmalen Fenster oder auf dem Tablet.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI -->
+      <section class="section" id="ki">
+        <div class="wrap">
+          <div class="ai-layout">
+            <div>
+              <span class="kicker">KI-Assistent</span>
+              <h2 style="margin-top: 16px; font-size: clamp(34px, 4.6vw, 52px)">Fragen statt suchen.</h2>
+              <p style="margin-top: 16px; color: var(--ink-soft); font-size: 18.5px">
+                Die KI ist optional. Läuft LM Studio oder Ollama auf deinem Rechner, bleibt alles auf deinem Gerät.
+                Wer lieber ein starkes Cloud-Modell nutzt, verbindet OpenRouter. Ohne Modell bleibt Lesen und Suchen
+                voll nutzbar.
+              </p>
+              <div class="providers" aria-label="Unterstützte KI-Anbieter">
+                <span class="provider-pill"><i></i>LM Studio / Bionic</span>
+                <span class="provider-pill"><i></i>Ollama</span>
+                <span class="provider-pill"><i></i>llama.cpp</span>
+                <span class="provider-pill cloud"><i></i>OpenRouter</span>
+                <span class="provider-pill"><i></i>Eigene OpenAI-API</span>
+              </div>
+            </div>
+            <ul class="mode-list">
+              <li class="mode-card">
+                <strong>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>
+                  Quellen-Modus
+                </strong>
+                <p>Antwortet nur anhand deiner Bibliothek und belegt jede Aussage mit [1], [2] … Gibt es keinen Treffer, sagt er das und nennt Tipps.</p>
+              </li>
+              <li class="mode-card">
+                <strong>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z" /><path d="M3 12h18" /></svg>
+                  Allgemein-Modus
+                </strong>
+                <p>Das Modell darf auch eigenes Wissen nutzen; passende Bibliotheksstellen werden trotzdem als Kontext angeboten.</p>
+              </li>
+              <li class="mode-card">
+                <strong>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16" /><path d="M4 12h10" /><path d="M4 18h13" /></svg>
+                  Zusammenfassen
+                </strong>
+                <p>Fasst den geöffneten Artikel in Kernpunkten zusammen – direkt aus dem Reader gestartet.</p>
+              </li>
+              <li class="mode-card">
+                <strong>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3" /><path d="M9 20h6" /><path d="M12 4v16" /></svg>
+                  Antwortsprache &amp; Länge
+                </strong>
+                <p>Deutsch, Englisch oder automatisch; Antwortlänge, Quellenzahl und Temperatur stellst du in den Einstellungen ein.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Download -->
+      <section class="section download" id="download">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="kicker">Download</span>
+            <h2>In einer Minute startklar.</h2>
+            <p>
+              Wähle den Installer für einen festen Platz im Startmenü oder die portable ZIP für den USB-Stick.
+              Beides bringt alles mit – Python und Node.js sind nicht nötig.
+            </p>
+          </div>
+          <div class="download-grid">
+            <article class="download-card recommended">
+              <span class="download-badge">Empfohlen</span>
+              <h3>ZimNova installieren</h3>
+              <p>
+                Herunterladen, doppelklicken, fertig. Installation pro Benutzer ohne Administratorrechte,
+                Startmenü-Eintrag und optional ein Desktop-Symbol. Updates lassen deine Bibliothek in Ruhe.
+              </p>
+              <div class="download-file">
+                <code>ZimNova-Setup-1.0.0.exe</code>
+                <span>43,7 MB · Windows 10/11 (64 Bit)</span>
+              </div>
+              <a
+                class="btn btn-primary"
+                href="https://github.com/JackONeill199/zimnova-app/releases/download/v1.0.0/ZimNova-Setup-1.0.0.exe"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12" />
+                  <path d="m7 10 5 5 5-5" />
+                  <path d="M5 21h14" />
+                </svg>
+                Installer herunterladen
+              </a>
+            </article>
+            <article class="download-card">
+              <span class="download-badge">Portable</span>
+              <h3>Ohne Installation starten</h3>
+              <p>
+                ZIP entpacken und <code>ZimNova.exe</code> im Ordner <code>ZimNova\</code> starten. Die Daten landen
+                im Unterordner <code>data\</code> neben der Exe – praktisch für USB-Stick oder Wechselplatte.
+              </p>
+              <div class="download-file">
+                <code>ZimNova-1.0.0-windows-portable.zip</code>
+                <span>58,0 MB · Windows 10/11 (64 Bit)</span>
+              </div>
+              <a
+                class="btn"
+                href="https://github.com/JackONeill199/zimnova-app/releases/download/v1.0.0/ZimNova-1.0.0-windows-portable.zip"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 8v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8" />
+                  <path d="M3 8h18" />
+                  <path d="M12 3v9" />
+                  <path d="m8 9 4 3 4-3" />
+                </svg>
+                Portable ZIP herunterladen
+              </a>
+            </article>
+          </div>
+          <ul class="download-notes">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+              Kein Python, kein Node.js, keine Adminrechte
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+              Beispiel-Sammlung OWASP Top 10 ist dabei
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+              Desktop-Fenster über WebView2, sonst Browser
+            </li>
+          </ul>
+          <p class="download-more">
+            Der Installer ist nicht signiert – Windows SmartScreen kann beim ersten Start nachfragen.
+            <a href="https://github.com/JackONeill199/zimnova-app/releases" target="_blank" rel="noopener">Alle Releases ansehen</a>
+            ·
+            <a href="https://github.com/JackONeill199/zimnova-app#readme" target="_blank" rel="noopener">README mit Details</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="fragen">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="kicker">Gut zu wissen</span>
+            <h2>Häufige Fragen</h2>
+          </div>
+          <div class="faq-grid">
+            <article class="faq-card">
+              <h3>Brauche ich Internet?</h3>
+              <p>Nein. Lesen, Suchen und ein lokales KI-Modell funktionieren komplett offline. Nur OpenRouter braucht eine Verbindung.</p>
+            </article>
+            <article class="faq-card">
+              <h3>Wo sind meine ZIM-Dateien?</h3>
+              <p>Genau dort, wo du sie hast. ZimNova liest sie direkt und kopiert nichts. Beim Entfernen aus der Bibliothek bleibt die Datei auf der Festplatte.</p>
+            </article>
+            <article class="faq-card">
+              <h3>Wo landen Einstellungen und Verlauf?</h3>
+              <p>Lokal auf deinem Rechner: beim Installer unter <code>%LOCALAPPDATA%\ZimNova</code>, bei der portablen Version im Unterordner <code>data\</code> neben der Exe.</p>
+            </article>
+            <article class="faq-card">
+              <h3>Woher bekomme ich Bibliotheken?</h3>
+              <p>Auf <a href="https://library.kiwix.org" target="_blank" rel="noopener">library.kiwix.org</a> gibt es tausende ZIM-Dateien – von Wikipedia über Wikivoyage bis zu Anleitungen. Einmal geladen, laufen sie für immer offline.</p>
+            </article>
+            <article class="faq-card">
+              <h3>Welche KI passt zu mir?</h3>
+              <p>Für den Quellen-Modus reicht ein 7–14B-Modell mit gutem Deutsch (z. B. Qwen, Gemma, Mistral Small) in LM Studio, Ollama oder llama.cpp. OpenRouter ist die Cloud-Alternative.</p>
+            </article>
+            <article class="faq-card">
+              <h3>Was ist mit Linux und macOS?</h3>
+              <p>Die fertigen Pakete gibt es aktuell für Windows. Linux und macOS laufen aus dem Quellcode mit <code>./start.sh</code>.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-inner">
+          <div class="footer-copy">
+            <a class="brand" href="#top">
+              <img class="brand-mark" src="favicon.svg" alt="" width="34" height="34" />
+              <span class="brand-copy">
+                <span class="brand-name">ZimNova</span>
+                <span class="brand-sub">Offline-Wissen</span>
+              </span>
+            </a>
+            <p>Lokaler ZIM-Viewer mit KI-Assistent. Ruhig lesen, schnell suchen, mit Quellen fragen.</p>
+          </div>
+          <nav class="footer-links" aria-label="Fußzeilen-Links">
+            <a href="#funktionen">Funktionen</a>
+            <a href="#einblicke">Einblicke</a>
+            <a href="#ki">KI</a>
+            <a href="#download">Download</a>
+            <a href="https://github.com/JackONeill199/zimnova-app/releases" target="_blank" rel="noopener">Releases</a>
+            <a href="https://github.com/JackONeill199/zimnova-app" target="_blank" rel="noopener">GitHub</a>
+          </nav>
+        </div>
+        <div class="footer-legal">
+          <span>ZimNova 1.0.0 · Kostenlos · Keine Telemetrie</span>
+          <span>ZIM-Dateien von <a href="https://library.kiwix.org" target="_blank" rel="noopener">library.kiwix.org</a> · basiert auf libzim</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
