@@ -14,8 +14,8 @@ Die Pakete liegen unter [Releases](https://github.com/JackONeill199/zimnova-app/
 
 | Paket | Größe | Beschreibung |
 | --- | --- | --- |
-| [ZimNova-Setup-1.0.0.exe](https://github.com/JackONeill199/zimnova-app/releases/download/v1.0.0/ZimNova-Setup-1.0.0.exe) | 43,7 MB | **Installer (empfohlen):** herunterladen, doppelklicken, fertig. Keine Administratorrechte nötig. Startmenü-Eintrag und optionales Desktop-Symbol. |
-| [ZimNova-1.0.0-windows-portable.zip](https://github.com/JackONeill199/zimnova-app/releases/download/v1.0.0/ZimNova-1.0.0-windows-portable.zip) | 58,0 MB | **Portable:** entpacken und `ZimNova.exe` in `ZimNova\` starten. Ohne Installation; die Daten liegen im Unterordner `data\` neben der Exe. |
+| [ZimNova-Setup-1.0.1.exe](https://github.com/JackONeill199/zimnova-app/releases/download/v1.0.1/ZimNova-Setup-1.0.1.exe) | 43,7 MB | **Installer (empfohlen):** herunterladen, doppelklicken, fertig. Keine Administratorrechte nötig. Startmenü-Eintrag und optionales Desktop-Symbol. |
+| [ZimNova-1.0.1-windows-portable.zip](https://github.com/JackONeill199/zimnova-app/releases/download/v1.0.1/ZimNova-1.0.1-windows-portable.zip) | 58,0 MB | **Portable:** entpacken und `ZimNova.exe` in `ZimNova\` starten. Ohne Installation; die Daten liegen im Unterordner `data\` neben der Exe. |
 
 **Voraussetzungen:** Windows 10/11 (64 Bit). Für das Desktop-Fenster wird die WebView2-Runtime gebraucht (auf aktuellen Windows-Systemen vorhanden); klappt das Fenster nicht, öffnet ZimNova die Oberfläche im Standardbrowser. Linux und macOS laufen weiterhin aus dem Quellcode mit `./start.sh`.
 
